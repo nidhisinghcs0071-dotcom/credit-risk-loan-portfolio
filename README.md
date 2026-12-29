@@ -57,7 +57,7 @@ Python generator ──► borrowers, loans, ────────┘        
 | 10 | Was the bad quarter just a channel-mix effect? | Same channel compared inside vs outside that quarter |
 
 **Definitions used:** DPD = days past due · 30+ / 90+ = more than 30 / 90 days late · POS = principal outstanding of active loans ·
-Collection efficiency = collected ÷ demand (this month's EMI + overdue; prepayments excluded) · Cure rate = % of 1-30 DPD loans back to current next month ·
+Collection efficiency = collected ÷ demand (this month's EMI + overdue; prepayments excluded) · Cure rate = % of late loans back to current next month (by zone: 1-30 DPD loans only) ·
 Bad rate = % of loans ever 90+ DPD within 12 months on book.
 
 ## Impact: findings
@@ -76,7 +76,7 @@ Bad rate = % of loans ever 90+ DPD within 12 months on book.
 1. **Tighten DSA sourcing for scores below 650** (or require a co-applicant or a lower ticket).
 2. **Prioritise 1-30 DPD calls**, ranked by expected roll amount (`outputs/08_call_priority.csv`).
 3. **Review East zone collections**: staffing, field visits and agency performance.
-4. **Add a vintage early warning at 3–6 months on book**, so a bad quarter is caught a year earlier.
+4. **Add a vintage early warning at 3–6 months on book**, so a bad quarter is caught 6–9 months earlier.
 5. **Report 90+ as both % and Rs amount** while the book is shrinking.
 
 ## How to run
