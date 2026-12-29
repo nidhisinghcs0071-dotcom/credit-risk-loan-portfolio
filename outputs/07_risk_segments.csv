@@ -1,0 +1,13 @@
+credit_score_band,sourcing_channel,loans,avg_ticket_lakh,bad_rate_mob12_pct,written_off_pct
+<650,DSA,387,3.03,21.96,28.68
+<650,Digital Partner,238,3.37,18.91,26.89
+650-699,DSA,984,3.4,9.65,16.36
+<650,Direct,350,3.17,6.86,11.43
+650-699,Digital Partner,618,3.37,6.63,10.36
+700-749,DSA,1329,3.3,4.59,8.65
+650-699,Direct,991,3.44,3.63,5.75
+700-749,Digital Partner,808,3.16,3.09,4.21
+750+,DSA,1175,3.35,2.38,3.32
+700-749,Direct,1336,3.22,1.42,3.14
+750+,Digital Partner,724,3.36,0.97,1.93
+750+,Direct,1060,3.24,0.75,0.85
